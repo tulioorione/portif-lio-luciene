@@ -1,39 +1,45 @@
-# Portfólio Luciene Venâncio
+# Portfolio Luciene Venancio
 
-Este repositório reúne uma versão enxuta, organizada e pronta para publicação no GitHub do portfólio institucional de Luciene Venâncio, arquiteta e urbanista.
+Este repositorio apresenta a versao publicada no GitHub do portfolio institucional de Luciene Venancio, arquiteta e urbanista.
 
-O projeto foi estruturado como um site estático, com foco em boa apresentação visual, navegação fluida e manutenção simples. A proposta aqui não foi apenas "subir uma página", mas transformar o material em uma vitrine digital mais limpa, profissional e fácil de entender para quem visita o repositório.
+O projeto foi organizado como um site estatico, leve e de manutencao simples, com foco em apresentar o trabalho de forma clara, elegante e profissional.
+
+## Preview do projeto
+
+![Resultado final do site](./Site%20final/Resultado%20Final.png)
+
+![Preview adicional do projeto](./Site%20final/Documenta%C3%A7%C3%A3o%20com%20print.PNG)
 
 ## Sobre o projeto
 
 O site apresenta:
 
-- apresentação profissional da arquiteta
-- áreas de atuação
-- trajetória e experiência técnica
-- seleção de projetos e estudos urbanos
-- seção de propósito profissional
-- canais de contato e formulário de mensagem
+- apresentacao profissional
+- areas de atuacao
+- experiencia tecnica
+- selecao de projetos
+- proposito profissional
+- contatos e formulario de mensagem
 
-Além do conteúdo institucional, o front-end foi organizado para transmitir uma sensação mais editorial e contemporânea, com atenção a tipografia, hierarquia visual, responsividade e pequenos movimentos de interface.
+Mais do que publicar uma pagina, a ideia deste repositorio foi transformar o material em uma vitrine digital mais limpa, organizada e facil de entender para quem visitar o GitHub.
 
 ## Tecnologias utilizadas
 
 - HTML5
 - CSS3
 - JavaScript vanilla
-- Formspree para envio do formulário de contato
-- Google Fonts para tipografia
+- Formspree
+- Google Fonts
 
-## Principais características
+## Destaques da implementacao
 
-- site estático, sem dependência de framework
-- estrutura leve e fácil de publicar no GitHub Pages
+- site estatico, sem framework
 - layout responsivo para desktop e mobile
-- animações suaves com `IntersectionObserver` e `requestAnimationFrame`
-- efeito de parallax em elementos visuais principais
-- organização simplificada de assets e imagens do portfólio
-- código limpo para manutenção futura
+- animacoes suaves com `IntersectionObserver`
+- efeitos visuais com `requestAnimationFrame`
+- suporte a `prefers-reduced-motion`
+- organizacao enxuta de imagens e assets
+- estrutura simples para manutencao futura
 
 ## Estrutura do projeto
 
@@ -41,6 +47,7 @@ Além do conteúdo institucional, o front-end foi organizado para transmitir uma
 .
 |-- index.html
 |-- README.md
+|-- Site final/
 |-- css/
 |   `-- style.css
 |-- js/
@@ -55,54 +62,44 @@ Além do conteúdo institucional, o front-end foi organizado para transmitir uma
 
 ## Como executar localmente
 
-Como este é um projeto estático, você pode abrir o arquivo `index.html` diretamente no navegador.
+Voce pode abrir o arquivo `index.html` diretamente no navegador.
 
-Se preferir uma experiência melhor durante ajustes locais, use uma extensão como Live Server no VS Code ou qualquer servidor simples. Exemplo com Python:
+Se quiser uma experiencia melhor durante ajustes locais, rode um servidor simples. Exemplo:
 
 ```bash
 python -m http.server 8000
 ```
 
-Depois, acesse:
+Depois acesse:
 
 ```text
 http://localhost:8000
 ```
 
-## Publicação
+## Publicacao
 
-Este projeto está pronto para ser publicado no GitHub Pages.
+O projeto esta pronto para publicacao no GitHub Pages.
 
-Passo a passo:
+Passos basicos:
 
-1. envie os arquivos para o repositório remoto
-2. ative o GitHub Pages nas configurações do repositório
-3. escolha a branch principal e a pasta raiz
-4. aguarde a geração da URL pública
+1. enviar os arquivos para o repositorio remoto
+2. ativar o GitHub Pages nas configuracoes do repositorio
+3. selecionar a branch principal e a pasta raiz
+4. aguardar a URL publica ser gerada
 
-## Pontos de destaque técnicos
+## Contexto deste repositorio
 
-- O cabeçalho ajusta automaticamente o espaçamento da página para evitar sobreposição com a navegação fixa.
-- As animações de entrada respeitam acessibilidade com suporte a `prefers-reduced-motion`.
-- As imagens da seção de projetos foram reorganizadas com nomes legíveis para deixar o repositório mais profissional.
-- O CSS foi reduzido para manter apenas estilos realmente usados pela versão atual do site.
+Esta versao foi preparada para exibicao no GitHub com uma estrutura mais objetiva e profissional, removendo arquivos de processo e mantendo apenas o que faz parte da experiencia final do site.
 
-## Contexto deste repositório
+## Conteudo e creditos
 
-Esta versão foi preparada para apresentação no GitHub de forma mais organizada e objetiva. O foco foi remover arquivos de processo, limpar a estrutura e deixar apenas o que realmente faz parte da experiência final do site.
+As informacoes profissionais, imagens e contatos exibidos no site pertencem ao portfolio de Luciene Venancio.
 
-Em outras palavras: quem abrir este repositório encontra um projeto mais direto, mais bonito de navegar e mais fácil de manter.
-
-## Conteúdo e créditos
-
-As informações profissionais, imagens e contatos exibidos no site dizem respeito ao portfólio de Luciene Venâncio.
-
-Este repositório registra a implementação front-end e a organização da versão publicada no GitHub.
+Este repositorio registra a implementacao front-end e a organizacao da versao publicada.
 
 ## Melhorias futuras
 
-- adicionar preview visual do projeto no README
-- configurar domínio personalizado, se necessário
-- incluir política de uso de conteúdo e licença do código
-- adicionar otimização extra de imagens, se quiser reduzir ainda mais o peso total
-
+- adicionar link publico do GitHub Pages no topo do README
+- incluir dominio personalizado, se necessario
+- adicionar licenca do codigo e uso de conteudo
+- otimizar ainda mais as imagens do projeto
