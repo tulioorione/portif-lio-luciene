@@ -1,5 +1,7 @@
 # Portfolio Luciene Venancio
 
+> 🌐 **Site no ar:** https://lucienevenancio.github.io/luciene-arquitetura/
+
 Este repositorio apresenta a versao publicada no GitHub do portfolio institucional de Luciene Venancio, arquiteta e urbanista.
 
 O projeto foi organizado como um site estatico, leve e de manutencao simples, com foco em apresentar o trabalho de forma clara, elegante e profissional.
